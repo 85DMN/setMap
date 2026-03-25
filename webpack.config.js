@@ -1,5 +1,5 @@
-const path = require('path')
-const HtmlWebpackPligin = require('html-webpack-plugin')
+const path = require('path');
+const HtmlWebpackPligin = require('html-webpack-plugin');
 
 module.exports = {
     entry: {
@@ -7,7 +7,7 @@ module.exports = {
     },
     output: {
         path: path.resolve(__dirname, './dist'),
-        filename: '[name].bundle.js'
+        filename: '[name].bundle.js',
     },
     module: {
         rules: [
@@ -20,8 +20,8 @@ module.exports = {
     },
     plugins: [
         new HtmlWebpackPligin({
-            template: './src/template.html'
-        })
-    ]
+            template: './src/template.html',
+        }),
+    ],
     
-}
+};
